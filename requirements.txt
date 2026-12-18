@@ -6,3 +6,8 @@ pypdf
 pymupdf
 ipykernel
 tqdm
+sentence-transformers
+faiss-cpu
+chromadb
+langchain_huggingface
+langchain_ollama
