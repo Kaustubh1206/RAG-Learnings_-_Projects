@@ -11,3 +11,4 @@ faiss-cpu
 chromadb
 langchain_huggingface
 langchain_ollama
+langchain_experimental
