@@ -12,3 +12,5 @@ chromadb
 langchain_huggingface
 langchain_ollama
 langchain_experimental
+tiktoken
+langchain_openai
