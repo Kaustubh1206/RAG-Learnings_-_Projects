@@ -14,3 +14,4 @@ langchain_ollama
 langchain_experimental
 tiktoken
 langchain_openai
+wikipedia
