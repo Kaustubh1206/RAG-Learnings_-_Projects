@@ -15,3 +15,5 @@ langchain_experimental
 tiktoken
 langchain_openai
 wikipedia
+youtube_transcript_api
+pytube
